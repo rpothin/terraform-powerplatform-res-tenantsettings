@@ -2,39 +2,20 @@
 
 Thank you for your interest in contributing to this project! We appreciate your enthusiasm.
 
-## Current Status
-
-This project is in its **early stages**. We are not yet accepting code contributions while we establish:
-
-- Coding guidelines and style standards
-- Testing requirements and patterns
-- Code review processes
-- CI/CD pipeline maturity
-
-## How You Can Help Today
-
-Even though we're not accepting code contributions yet, there are several ways you can participate:
+## How to Participate
 
 | Channel                                 | Use For                                                        |
 | --------------------------------------- | -------------------------------------------------------------- |
-| [GitHub Issues](../../issues)           | Report bugs, suggest features                                  |
-| [GitHub Discussions](../../discussions) | General conversations, ideas, community support, ask questions |
+| [GitHub Discussions](https://github.com/rpothin/terraform-powerplatform-res-tenantsettings/discussions) | Questions, ideas, and community support |
+| [GitHub Issues](https://github.com/rpothin/terraform-powerplatform-res-tenantsettings/issues) | Actionable bug reports and proposals |
 
 ### Filing Issues
 
-- **Bug reports**: Use the [bug report template](../../issues/new?template=bug_report.yml)
-- **Feature requests**: Use the [feature request template](../../issues/new?template=feature_request.yml)
+- **Bug reports**: Use the [bug report template](https://github.com/rpothin/terraform-powerplatform-res-tenantsettings/issues/new?template=bug_report.yml).
+- **Actionable proposals**: Use the [feature request template](https://github.com/rpothin/terraform-powerplatform-res-tenantsettings/issues/new?template=feature_request.yml). Discuss ideas first when they need exploration.
+- **Security vulnerabilities**: Follow [SECURITY.md](SECURITY.md); do not report them publicly.
 
-## When Will Code Contributions Open?
-
-We plan to open code contributions once the following are in place:
-
-1. Documented coding standards and style guide
-2. Comprehensive test coverage requirements
-3. Established code review workflow
-4. Mature CI/CD pipelines
-
-We will update this file and announce when code contributions are welcome. Watch this repository to stay informed.
+The maintainer retains responsibility for implementation, with AI assistance where useful. Community implementation pull requests are not accepted; maintainer-authored and automated maintenance pull requests remain part of the workflow.
 
 ## Code of Conduct
 

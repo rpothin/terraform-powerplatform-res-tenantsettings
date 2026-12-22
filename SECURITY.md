@@ -14,12 +14,14 @@ If you discover a security vulnerability in this module, please report it respon
 ### How to Report
 
 1. **Do NOT open a public issue** for security vulnerabilities.
-2. Email the maintainer directly at the address listed in [MAINTAINERS.md](MAINTAINERS.md), or use [GitHub's private vulnerability reporting](../../security/advisories/new).
+2. Use [GitHub's private vulnerability reporting](https://github.com/rpothin/terraform-powerplatform-res-tenantsettings/security/advisories/new).
 3. Include:
    - Description of the vulnerability
    - Steps to reproduce
    - Potential impact
    - Suggested fix (if any)
+
+The same private form is also used for confidential conduct reports; see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Conduct reports must not be published as security advisories.
 
 ### What to Expect
 
