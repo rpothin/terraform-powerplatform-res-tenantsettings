@@ -1,3 +1,3 @@
 locals {
-  probe="ruleset"
+  probe = "ruleset"
 }
