@@ -21,6 +21,8 @@ If you discover a security vulnerability in this module, please report it respon
    - Potential impact
    - Suggested fix (if any)
 
+The same private form is also used for confidential conduct reports; see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Conduct reports must not be published as security advisories.
+
 ### What to Expect
 
 - **Acknowledgment** within a reasonable time of your report.
